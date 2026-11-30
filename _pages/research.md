@@ -32,7 +32,7 @@ redirect_from:
 
 * **Hongqiang Yan**, Mark Manfredo, Ashok K. Mishra. *How Economic News Drives Volatility in Commodity Markets.*
 
-* Jiatong Li, **Hongqiang Yan**.   *Uniform Inference in High-Dimensional Threshold Regression Models.*  
+* Jiatong Li, **Hongqiang Yan**.   *Inference for High-Dimensional Regression with a Possible Threshold.*  
   [Latest version](https://arxiv.org/abs/2404.08105)  
   [Supplementary Material](https://github.com/hongqiangyan/DTLasso)
 
